@@ -1,1 +1,2 @@
 Alex Schectman
+schectma@oregonstate.edu
